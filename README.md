@@ -11,10 +11,7 @@ Welcome to **Wapp**! This repository includes a simple and elegant weather appli
 3. [Packages & Libraries Used](#-packages--libraries-used)  
 4. [Getting Started](#-getting-started)  
 5. [Setup](#-setup)  
-6. [Features](#-features)  
-7. [Demo & Screenshots](#-demo--screenshots)  
-8. [Acknowledgments](#-acknowledgments)  
-9. [License](#-license)
+ 
 
 ---
 
