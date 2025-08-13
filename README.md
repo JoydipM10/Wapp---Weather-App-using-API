@@ -51,7 +51,7 @@ Follow these steps to set up the project in your local environment:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jenil-Desai/Wapp.git
+  https://github.com/JoydipM10/Wapp---Weather-App-using-API.git
    ```
 2. Install dependencies:
    ```bash
@@ -82,28 +82,3 @@ Explore the unique features available in this application:
 - **Detailed weather information**, including temperature, humidity, max temperature, and min temperature
 - **Responsive design** for both desktop and mobile devices
 
----
-
-## 🔗 Demo & Screenshots
-
-- [Demo](https://Wapp-bay.vercel.app/)
-
----
-
-## 🙏 Acknowledgments
-
-We’d like to thank the following contributors and resources:
-
-- **[Apna College's Delta 3.0 Course](https://www.apnacollege.in/)** - Course resource.
-- **[Open Weather Docs](https://openweathermap.org/)** - Documentation for Open Weather.
-- **[Material UI Docs](https://mui.com/)** - Documentation for Material UI.
-
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LICENSE) file for details.
-
----
-
-### Enjoy exploring and contributing to Wapp!
