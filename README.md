@@ -1,6 +1,6 @@
-# 🌐 Aura
+# 🌐 Wapp
 
-Welcome to **Aura**! This repository includes a simple and elegant weather application built with React.js and powered by the OpenWeather API. Get real-time weather updates and forecasts with a clean and intuitive interface.
+Welcome to **Wapp**! This repository includes a simple and elegant weather application built with React.js and powered by the OpenWeather API. Get real-time weather updates and forecasts with a clean and intuitive interface.
 
 ---
 
@@ -20,7 +20,7 @@ Welcome to **Aura**! This repository includes a simple and elegant weather appli
 
 ## 🌟 Overview
 
-**Description**: Aura is a simple and elegant weather application built with React.js and powered by the OpenWeather API. Get real-time weather updates and forecasts with a clean and intuitive interface.
+**Description**: Wapp is a simple and elegant weather application built with React.js and powered by the OpenWeather API. Get real-time weather updates and forecasts with a clean and intuitive interface.
 
 ---
 
@@ -51,7 +51,7 @@ Follow these steps to set up the project in your local environment:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jenil-Desai/aura.git
+   git clone https://github.com/Jenil-Desai/Wapp.git
    ```
 2. Install dependencies:
    ```bash
@@ -86,7 +86,7 @@ Explore the unique features available in this application:
 
 ## 🔗 Demo & Screenshots
 
-- [Demo](https://aura-bay.vercel.app/)
+- [Demo](https://Wapp-bay.vercel.app/)
 
 ---
 
@@ -106,4 +106,4 @@ This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LIC
 
 ---
 
-### Enjoy exploring and contributing to Aura!
+### Enjoy exploring and contributing to Wapp!
